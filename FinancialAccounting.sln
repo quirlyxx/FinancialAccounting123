@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinancialAccounting", "FinancialAccounting\FinancialAccounting.csproj", "{FDDBFE10-6683-45EC-9AEB-22EA37BE9DBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDDBFE10-6683-45EC-9AEB-22EA37BE9DBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDDBFE10-6683-45EC-9AEB-22EA37BE9DBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDDBFE10-6683-45EC-9AEB-22EA37BE9DBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDDBFE10-6683-45EC-9AEB-22EA37BE9DBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C206CDF-7511-4617-8CD5-95842DDCBA58}
+	EndGlobalSection
+EndGlobal
